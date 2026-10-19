@@ -1,0 +1,124 @@
+/home/vuser/NetworkAttackSimulator/nasim/envs/render.py:17: UserWarning: Unable to import Matplotlib with TkAgg backend due to following exception: "<class 'ImportError'> cannot import name 'ImageTk' from 'PIL' (/usr/lib/python3/dist-packages/PIL/__init__.py)". NASIM can still run but GUI functionallity may not work as expected.
+  warnings.warn(
+
+Running DQN with config:
+{'batch_size': 32,
+ 'env': <nasim.envs.environment.NASimEnv object at 0x7feaf2892dc0>,
+ 'exploration_steps': 10000,
+ 'final_epsilon': 0.05,
+ 'gamma': 0.99,
+ 'hidden_sizes': [64, 64],
+ 'kwargs': {'env_name': 'tiny',
+            'init_epsilon': 1.0,
+            'partially_obs': False,
+            'quite': True,
+            'render_eval': False},
+ 'lr': 0.001,
+ 'replay_size': 100000,
+ 'seed': 0,
+ 'self': <__main__.DQNAgent object at 0x7feaf2892d90>,
+ 'target_update_freq': 1000,
+ 'training_steps': 20000,
+ 'verbose': True}
+
+Using Neural Network running on device=cpu:
+DQN(
+  (layers): ModuleList(
+    (0): Linear(in_features=56, out_features=64, bias=True)
+    (1): Linear(in_features=64, out_features=64, bias=True)
+  )
+  (out): Linear(in_features=64, out_features=18, bias=True)
+)
+
+Starting training
+
+Episode 10:
+	steps done = 898 / 20000
+	return = 65.0
+	goal = True
+
+Episode 20:
+	steps done = 1946 / 20000
+	return = 104.0
+	goal = True
+
+Episode 30:
+	steps done = 2890 / 20000
+	return = -17.0
+	goal = True
+
+Episode 40:
+	steps done = 3786 / 20000
+	return = 161.0
+	goal = True
+
+Episode 50:
+	steps done = 4515 / 20000
+	return = 102.0
+	goal = True
+
+Episode 60:
+	steps done = 5133 / 20000
+	return = 176.0
+	goal = True
+
+Episode 70:
+	steps done = 6172 / 20000
+	return = 64.0
+	goal = True
+
+Episode 80:
+	steps done = 6858 / 20000
+	return = 57.0
+	goal = True
+
+Episode 90:
+	steps done = 7744 / 20000
+	return = 169.0
+	goal = True
+
+Episode 100:
+	steps done = 9149 / 20000
+	return = 152.0
+	goal = True
+
+Episode 110:
+	steps done = 10599 / 20000
+	return = 157.0
+	goal = True
+
+Episode 120:
+	steps done = 11390 / 20000
+	return = 143.0
+	goal = True
+
+Episode 130:
+	steps done = 12193 / 20000
+	return = 153.0
+	goal = True
+
+Episode 140:
+	steps done = 13550 / 20000
+	return = 20.0
+	goal = True
+
+Episode 150:
+	steps done = 14342 / 20000
+	return = 120.0
+	goal = True
+
+Episode 160:
+	steps done = 15552 / 20000
+	return = -29.0
+	goal = True
+
+Episode 170:
+	steps done = 17649 / 20000
+	return = -137.0
+	goal = True
+Training complete
+
+Episode 179:
+	steps done = 20000 / 20000
+	return = -469.0
+	goal = False

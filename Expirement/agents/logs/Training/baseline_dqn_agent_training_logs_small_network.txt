@@ -1,0 +1,109 @@
+/home/vuser/NetworkAttackSimulator/nasim/envs/render.py:17: UserWarning: Unable to import Matplotlib with TkAgg backend due to following exception: "<class 'ImportError'> cannot import name 'ImageTk' from 'PIL' (/usr/lib/python3/dist-packages/PIL/__init__.py)". NASIM can still run but GUI functionallity may not work as expected.
+  warnings.warn(
+
+Running DQN with config:
+{'batch_size': 64,
+ 'env': <nasim.envs.environment.NASimEnv object at 0x7ff436b32040>,
+ 'exploration_steps': 50000,
+ 'final_epsilon': 0.05,
+ 'gamma': 0.99,
+ 'hidden_sizes': [128, 128],
+ 'kwargs': {'env_name': 'small',
+            'init_epsilon': 1.0,
+            'partially_obs': False,
+            'quite': True,
+            'render_eval': False},
+ 'lr': 0.001,
+ 'replay_size': 100000,
+ 'seed': 0,
+ 'self': <__main__.DQNAgent object at 0x7ff436b32130>,
+ 'target_update_freq': 1000,
+ 'training_steps': 150000,
+ 'verbose': True}
+
+Using Neural Network running on device=cpu:
+DQN(
+  (layers): ModuleList(
+    (0): Linear(in_features=207, out_features=128, bias=True)
+    (1): Linear(in_features=128, out_features=128, bias=True)
+  )
+  (out): Linear(in_features=128, out_features=72, bias=True)
+)
+
+Starting training
+
+Episode 10:
+	steps done = 4330 / 150000
+	return = -339.0
+	goal = True
+
+Episode 20:
+	steps done = 9294 / 150000
+	return = -987.0
+	goal = True
+
+Episode 30:
+	steps done = 13581 / 150000
+	return = -390.0
+	goal = True
+
+Episode 40:
+	steps done = 17435 / 150000
+	return = -743.0
+	goal = True
+
+Episode 50:
+	steps done = 22477 / 150000
+	return = -154.0
+	goal = True
+
+Episode 60:
+	steps done = 30646 / 150000
+	return = -608.0
+	goal = True
+
+Episode 70:
+	steps done = 39671 / 150000
+	return = -1534.0
+	goal = False
+
+Episode 80:
+	steps done = 51048 / 150000
+	return = -1526.0
+	goal = False
+
+Episode 90:
+	steps done = 66048 / 150000
+	return = -1532.0
+	goal = False
+
+Episode 100:
+	steps done = 80778 / 150000
+	return = -1439.0
+	goal = False
+
+Episode 110:
+	steps done = 94015 / 150000
+	return = -1082.0
+	goal = True
+
+Episode 120:
+	steps done = 109015 / 150000
+	return = -1689.0
+	goal = False
+
+Episode 130:
+	steps done = 124015 / 150000
+	return = -1532.0
+	goal = False
+
+Episode 140:
+	steps done = 139015 / 150000
+	return = -1634.0
+	goal = False
+Training complete
+
+Episode 148:
+	steps done = 150000 / 150000
+	return = -502.0
+	goal = False

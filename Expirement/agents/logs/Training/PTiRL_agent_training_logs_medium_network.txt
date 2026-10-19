@@ -1,0 +1,109 @@
+/home/vuser/NetworkAttackSimulator/nasim/envs/render.py:17: UserWarning: Unable to import Matplotlib with TkAgg backend due to following exception: "<class 'ImportError'> cannot import name 'ImageTk' from 'PIL' (/usr/lib/python3/dist-packages/PIL/__init__.py)". NASIM can still run but GUI functionallity may not work as expected.
+  warnings.warn(
+
+Running DQN with config:
+{'batch_size': 128,
+ 'env': <nasim.envs.environment.NASimEnv object at 0x7f7c34eb31c0>,
+ 'exploration_steps': 150000,
+ 'final_epsilon': 0.05,
+ 'gamma': 0.99,
+ 'hidden_sizes': [256, 256],
+ 'kwargs': {'env_name': 'medium',
+            'init_epsilon': 1.0,
+            'partially_obs': False,
+            'quite': True,
+            'render_eval': False},
+ 'lr': 0.001,
+ 'replay_size': 100000,
+ 'seed': 0,
+ 'self': <__main__.DQNAgent object at 0x7f7c34eb3040>,
+ 'target_update_freq': 1000,
+ 'training_steps': 250000,
+ 'verbose': True}
+
+Using Neural Network running on device=cpu:
+DQN(
+  (layers): ModuleList(
+    (0): Linear(in_features=459, out_features=256, bias=True)
+    (1): Linear(in_features=256, out_features=256, bias=True)
+  )
+  (out): Linear(in_features=256, out_features=192, bias=True)
+)
+
+Starting training
+
+Episode 10:
+	steps done = 12204 / 250000
+	return = -986.0
+	goal = True
+
+Episode 20:
+	steps done = 26539 / 250000
+	return = -1406.0
+	goal = True
+
+Episode 30:
+	steps done = 40279 / 250000
+	return = -669.0
+	goal = True
+
+Episode 40:
+	steps done = 52914 / 250000
+	return = -2674.0
+	goal = False
+
+Episode 50:
+	steps done = 70038 / 250000
+	return = -2570.0
+	goal = False
+
+Episode 60:
+	steps done = 87113 / 250000
+	return = -2237.0
+	goal = True
+
+Episode 70:
+	steps done = 106306 / 250000
+	return = -2473.0
+	goal = False
+
+Episode 80:
+	steps done = 124754 / 250000
+	return = -1030.0
+	goal = True
+
+Episode 90:
+	steps done = 144754 / 250000
+	return = -2112.0
+	goal = False
+
+Episode 100:
+	steps done = 164754 / 250000
+	return = -2130.0
+	goal = False
+
+Episode 110:
+	steps done = 184754 / 250000
+	return = -2182.0
+	goal = False
+
+Episode 120:
+	steps done = 204754 / 250000
+	return = -2152.0
+	goal = False
+
+Episode 130:
+	steps done = 224754 / 250000
+	return = -2305.0
+	goal = False
+
+Episode 140:
+	steps done = 244754 / 250000
+	return = -2249.0
+	goal = False
+Training complete
+
+Episode 143:
+	steps done = 250000 / 250000
+	return = -1341.0
+	goal = False
