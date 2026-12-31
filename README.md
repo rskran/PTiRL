@@ -2,7 +2,7 @@
 
 ## Overview:
 
-PTiRL is a research framework that integrates Deep Q-Network (DQN) with Random Network Distillation (RND) to encourage exploration in autonomous penetration testing.  The experiments were conducted using Network Attack Simulator [NASim project](https://networkattacksimulator.readthedocs.io/en/latest/tutorials/installation.html) which is an abstract network attack simulator that has benchmark scenarios designed to be used for rapid testing of autonomous penetration testing agents based on reinforcement learning. In addition, The existing DQN agent provided by NASim is used as a baseline to evaluate the proposed PTiRL framework. Experiments were conducted across three NASim simulated network scenarios of increasing complexity: Tiny, Small, and Medium network 
+PTiRL is a research framework that integrates Deep Q-Network (DQN) with Random Network Distillation (RND) to encourage exploration in autonomous penetration testing.  The experiments were conducted using Network Attack Simulator NASim project which is an abstract network attack simulator that has benchmark scenarios designed to be used for rapid testing of autonomous penetration testing agents based on reinforcement learning. In addition, The existing DQN agent provided by NASim is used as a baseline to evaluate the proposed PTiRL framework. Experiments were conducted across three NASim simulated network scenarios of increasing complexity: Tiny, Small, and Medium network 
 
 ## Repository Content: 
 
