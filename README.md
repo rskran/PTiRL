@@ -8,7 +8,7 @@ PTiRL is a research framework that integrates Deep Q-Network (DQN) with Random N
 
 The repository contains the PTiRL implementation, run logs, and supporting experimental configurations
 
-For detailed information about the proposed framework, methodology, experimental setup, and evaluation results, please refer to the associated research publication: [link] (https://thesai.org/Publications/ViewPaper?Volume=17&Issue=10&Code=IJACSA&SerialNo=9)
+For detailed information about the proposed framework, methodology, experimental setup, and evaluation results, please refer to the associated research publication: [link](https://thesai.org/Publications/ViewPaper?Volume=17&Issue=10&Code=IJACSA&SerialNo=9)
 
 ## Acknowledgments:
 
