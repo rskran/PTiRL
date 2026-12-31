@@ -8,25 +8,13 @@ PTiRL is a research framework that integrates Deep Q-Network (DQN) with Random N
 
 The repository contains the PTiRL implementation, run logs, and supporting experimental configurations
 
-For detailed information about the proposed framework, methodology, experimental setup, and evaluation results, please refer to the associated research publication: Paper DOI/Link: will be updated soon. 
+For detailed information about the proposed framework, methodology, experimental setup, and evaluation results, please refer to the associated research publication: [link] (https://thesai.org/Publications/ViewPaper?Volume=17&Issue=10&Code=IJACSA&SerialNo=9)
 
-Acknowledgments:
+## Acknowledgments:
 
 This research builds upon the open-source [NASim project](https://networkattacksimulator.readthedocs.io/en/latest/tutorials/installation.html) developed by Jonathan Schwartz and contributors. 
 
 ## Disclaimer:
 
 This framework is intended for academic research and authorized security testing in simulated environments.
-
-## Repository Structure:
-
-The repository is organized as follows:
-
-PTiRL/
-├── test       # test
-├── test            #test
-├── test    # test
-├── test           # test
-├── test              # test
-└── test         # test
 
