@@ -12,7 +12,7 @@ For detailed information about the proposed framework, methodology, experimental
 
 ## Acknowledgments:
 
-This research builds upon the open-source [NASim project](https://networkattacksimulator.readthedocs.io/en/latest/tutorials/installation.html) developed by Jonathan Schwartz and contributors. 
+This research builds upon the open-source [NASim project](https://networkattacksimulator.readthedocs.io/en/latest/index.html) developed by Jonathan Schwartz and contributors. 
 
 ## Disclaimer:
 
